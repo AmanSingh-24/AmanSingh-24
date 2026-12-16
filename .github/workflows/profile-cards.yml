@@ -18,13 +18,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: vn7n24fzkq/github-profile-summary-cards@release/v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          # Falls back to the default token (public data only).
-          # Reuse PR_STATS_TOKEN if you added it, to include private contributions.
+          # Falls back to the default token. If the run fails with
+          # "Resource not accessible by integration", add a personal access
+          # token as the repo secret PR_STATS_TOKEN and re-run.
           GITHUB_TOKEN: ${{ secrets.PR_STATS_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"   # branch the cards are pushed to
+          UTC_OFFSET: 5         # shifts the productive-time chart to IST (approx.)
 
   snake:
     name: Generate contribution snake
