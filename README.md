@@ -15,316 +15,182 @@
 ╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝
 </pre>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=ISE+Undergrad+%7C+Full-Stack+Developer;DSA+Enthusiast+%7C+Problem+Solver;AI+%26+Sustainability+Tech+Builder" />
-</h3>
+<p align="center">
+  <b>Full-Stack Developer</b> &nbsp;·&nbsp; Backend &amp; Systems Focus &nbsp;·&nbsp; AI Integration
+  <br/>
+  <sub>B.E. Information Science &amp; Engineering @ DSCE, Bengaluru &nbsp;·&nbsp; Open to SWE Internships</sub>
+</p>
 
-<!-- ===================== STAT CARDS (4) ===================== -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AmanSingh-24&label=Profile%20Views&color=00F7FF&style=for-the-badge" />
   <img src="https://img.shields.io/github/followers/AmanSingh-24?label=Followers&style=for-the-badge&color=7B00FF" />
-  <img src="https://img.shields.io/badge/Total_Forks-3-FF6B6B?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/dynamic/json?color=4ECDC4&label=Commits&query=%24.total_count&url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3AAmanSingh-24&style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/IEEE_TENCON-2026_Published-FF6B6B?style=for-the-badge" />
 </p>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
-</div>
+<p align="center">
+  <a href="#about-me">About</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#github-analytics">Analytics</a> &nbsp;·&nbsp;
+  <a href="#connect-with-me">Contact</a>
+</p>
 
 ---
 
-<br/>
+## About Me
 
-## <img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30" /> Who Am I?
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-<table>
-<tr>
-<td>
-
-&nbsp;&nbsp;🔴&nbsp;&nbsp;🟡&nbsp;&nbsp;🟢&nbsp;&nbsp;&nbsp;**aman@devbox** — `zsh` — 80×24
-
-</td>
-</tr>
-<tr>
-<td>
-
-```bash
-$ whoami
-```
+Full-stack developer with a strong backend and systems focus, experienced in building and shipping production-grade products across web, data and AI. Gained hands-on experience through internships in SaaS and AI-driven teams. I enjoy owning features end to end, from database design to deployment.
 
 ```yaml
-name: Aman Kumar Singh
-education: B.E. Information Science & Engineering
-gpa: 9.87 / 10.0
-role: Full-Stack MERN Developer
-interests:
-  - Web Development
-  - Artificial Intelligence
-  - Data Science
-  - Sustainability Tech
-  - Blockchain Technology
-philosophy: "Learning by building, failing fast, iterating faster"
+name:      Aman Kumar Singh
+location:  Bengaluru, India
+role:      Full-Stack Developer (backend & systems focus)
+education: B.E. Information Science & Engineering, DSCE
+cgpa:      9.80 / 10
+focus:     [Backend Systems, Distributed Systems, LLM Integration]
+open_to:   Software Engineering Internships
 ```
 
-```bash
-$ cat what_i_do.md
-```
+### Experience
 
-- 🌐 Building scalable web applications with **MERN Stack**
-- 🤖 Exploring **AI & Machine Learning** projects
-- 🌱 Creating **Sustainability-focused** tech solutions
-- 🏆 Competing in **Hackathons** and solving real-world problems
-- 💡 Blending **Web Dev + AI + Blockchain** for innovative solutions
+**Full Stack SDE Intern · Zelosify** &nbsp;`Aug 2026 – Oct 2026`
+- Built an AI-assisted issue-resolution workflow for a B2B SaaS platform, using Express, BullMQ and Redis for background processing, with LLM triage and a human-approval step.
+- Engineered an asynchronous tenant data-export pipeline streaming to S3, and implemented tenant-aware API rate limiting using Redis.
 
-```bash
-$ _
-```
+**Full Stack Intern · Grep Digital** &nbsp;`Oct 2025 – Mar 2026`
+- Built a React/TypeScript natural-language incident search UI on a Flask and DeepSeek text-to-SQL pipeline, adding query caching (95% faster responses) and migrating Supabase to local PostgreSQL.
+- Co-authored *Drishti AI*, a peer-reviewed paper published at IEEE TENCON 2026, on NL-to-SQL semantic parsing and YOLOv8/OpenCV CCTV video retrieval for campus surveillance.
 
-</td>
-</tr>
-</table>
+### Education
 
-<br clear="both"/>
+**Dayananda Sagar College of Engineering, Bengaluru** &nbsp;`Oct 2024 – Present`
+B.E. in Information Science and Engineering · CGPA: **9.80**
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
+### Responsibilities
+
+- **Tech Team Member, Genesis Club (DSCE):** contribute to hackathon websites and volunteer at club-organized events.
+
+### Achievements
+
+- 📄 Co-authored *Drishti AI*, a peer-reviewed paper published at **IEEE TENCON 2026**.
+- 🥈 Won **2nd Place** at Udaya 2.0 Hackathon for an AI unlearning evaluation system.
+- 🏆 Ranked **Top 10** among 50+ teams in Solaris-X Hackathon's MCP-Based Systems track (2026).
 
 ---
 
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="30" /> Tech Arsenal
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&weight=600&size=20&duration=1500&pause=1000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=LANGUAGES" />
-<br/>
-<img src="https://skillicons.dev/icons?i=c,cpp,py,js,mysql&theme=dark&perline=8" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&weight=600&size=20&duration=1500&pause=1000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=FRONTEND+DEVELOPMENT" />
-<br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark&perline=8" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&weight=600&size=20&duration=1500&pause=1000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=BACKEND+%26+DATABASES" />
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase,firebase,nextjs&theme=dark&perline=8" />
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&weight=600&size=20&duration=1500&pause=1000&repeat=false&color=FFFFFF&center=true&vCenter=true&width=500&height=45&lines=TOOLS+%26+PLATFORMS" />
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vercel,arduino&theme=dark&perline=8" />
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
-
----
-
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="30" /> Featured Projects
-
-<div align="center">
+## Tech Stack
 
 <table>
 <tr>
-<th>Project</th>
-<th>Tech Stack</th>
-<th>Live</th>
+<td width="170"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=js,ts,py,c,cpp&theme=dark" /> &nbsp;<sub>+ SQL</sub></td>
 </tr>
-
 <tr>
-<td>🪨 <b>Stone Paper Scissors</b></td>
-<td>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</td>
-<td><a href="https://stone-paper-scissors-drab.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-FF6B6B?style=for-the-badge"/></a></td>
+<td><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,framer&theme=dark" /></td>
 </tr>
-
 <tr>
-<td>⭕ <b>Tic Tac Toe</b></td>
-<td>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-</td>
-<td><a href="https://tic-tac-toe-alpha-tawny-74.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-4ECDC4?style=for-the-badge"/></a></td>
+<td><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,redis,socketio&theme=dark" /></td>
 </tr>
-
 <tr>
-<td>⏱️ <b>Stopwatch</b></td>
-<td>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-</td>
-<td><a href="https://stop-watch-one-pi.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-FFD93D?style=for-the-badge&logoColor=black"/></a></td>
+<td><b>Databases</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,firebase,supabase&theme=dark" /></td>
 </tr>
-
 <tr>
-<td>✅ <b>To-Do List</b></td>
-<td>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
-</td>
-<td><a href="https://to-do-list-app-five-jet.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-6BCB77?style=for-the-badge"/></a></td>
+<td><b>Cloud &amp; Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,git,github,postman,vercel&theme=dark" /></td>
 </tr>
-
 <tr>
-<td>🏢 <b>BizSite</b></td>
+<td><b>AI / ML</b></td>
 <td>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LLM_Integration-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Text--to--SQL-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/DeepSeek-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Groq-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/XGBoost-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/YOLOv8-7B00FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/OpenCV-7B00FF?style=flat-square" />
 </td>
-<td><a href="https://bizsite-snowy.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-A66CFF?style=for-the-badge"/></a></td>
 </tr>
-
 <tr>
-<td>🌐 <b>Portfolio Website</b></td>
+<td><b>Concepts</b></td>
 <td>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Distributed_Systems-00F7FF?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Caching-00F7FF?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Background_Jobs-00F7FF?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Async_Architectures-00F7FF?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/REST_APIs-00F7FF?style=flat-square&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/JWT_&_RBAC-00F7FF?style=flat-square&labelColor=0D1117" />
 </td>
-<td><a href="https://aman-singhdev.vercel.app/"><img src="https://img.shields.io/badge/🔥_Live_Demo-00F7FF?style=for-the-badge&logoColor=black"/></a></td>
 </tr>
-
 </table>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
 
 ---
 
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="30" /> Experience
+## Featured Projects
 
 <table>
 <tr>
-<td width="40" align="center">🟢</td>
-<td>
-
-**Backend AI Engineering Intern** · FlyRank AI *(Internship)*
-`Jun 2026 – Present · 3 mos` · 📍 Bengaluru, Karnataka, India · Remote
-
-Currently interning at FlyRank AI as an AI intern, focusing on Backend AI Engineering.
-
+<td width="200" valign="top">
+  <h3><a href="https://github.com/AmanSingh-24/Orbis">Orbis</a></h3>
+  <sub>Distributed Cache + SDK</sub>
+</td>
+<td valign="top">
+  Self-healing distributed caching engine built from scratch. Consistent hashing with 150 virtual nodes, replication factor of 2, heartbeat-based failover and strict LRU eviction, taking reads from <b>3000ms to 2–5ms</b>. Ships as <b>2 NPM packages</b> (SDK and server) with a Light/Dark dashboard for cluster topology, node health and live queries.
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
 </td>
 </tr>
 <tr>
-<td align="center">┃</td>
-<td></td>
-</tr>
-<tr>
-<td width="40" align="center">🟣</td>
-<td>
-
-**Technical Team Member** · Genesis
-`Sep 2025 – Present · 1 yr` · 📍 Bengaluru, Karnataka, India
-
-Engineered and maintained hackathon websites with multiple merged PRs, supporting live event infrastructure and deployments.
-
+<td width="200" valign="top">
+  <h3><a href="https://github.com/AmanSingh-24/RentEase">RentEase</a></h3>
+  <sub>PropTech Platform</sub>
+</td>
+<td valign="top">
+  End-to-end rental lifecycle platform: marketplace listings, KYC onboarding, digital lease signing, rent payments, maintenance workflows, real-time messaging and move-out management. Role-based flows for Tenants, Owners and Admins, plus <b>Digital Witness</b>, a timestamped room-wise photo inspection system that reduces deposit disputes.
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
 </td>
 </tr>
 <tr>
-<td align="center">┃</td>
-<td></td>
-</tr>
-<tr>
-<td width="40" align="center">🔵</td>
-<td>
-
-**Full Stack Developer Intern** · Grep Digital *(Internship)*
-`Oct 2025 – Mar 2026 · 6 mos` · 📍 Bengaluru, Karnataka, India · Remote
-
-Designed and built the SQL data pipeline connecting the backend service layer to the product's AI model, enabling structured data flow and real-time inference.
-
+<td width="200" valign="top">
+  <h3><a href="https://github.com/AmanSingh-24/MargDarshan-AI">MargDarshan-AI</a></h3>
+  <sub>AI Logistics Platform</sub>
+</td>
+<td valign="top">
+  Predicts supply-chain disruptions with an XGBoost risk model trained on 10,000+ rows, then autonomously reroutes shipments in real time using a FastAPI backend. React dashboard with live fleet tracking, risk heatmaps and a Groq-powered AI chatbot.
+  <br/><br/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </td>
 </tr>
 </table>
 
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
+<p align="center"><sub>More work and write-ups on my <a href="https://aman-ks.vercel.app/">portfolio</a> or in the <a href="https://github.com/AmanSingh-24?tab=repositories">repositories</a> tab.</sub></p>
 
 ---
 
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122003-15d6f2d9-0a57-44c0-825e-5ff71e77f6a8.png" width="30" /> Achievements & Experience
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=AmanSingh-24&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1&column=7" />
-
-<br/><br/>
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-🥇<br/><b>Cash Prize Winner</b><br/><sub>MakerBlitz Hardware Hackathon</sub>
-
-</td>
-<td align="center" width="33%">
-
-🚀<br/><b>SIH Qualifier</b><br/><sub>Selected for Smart India Hackathon Internal Round</sub>
-
-</td>
-<td align="center" width="33%">
-
-👨‍💻<br/><b>Tech Team Member</b><br/><sub>Genesis Club – DSCE</sub>
-
-</td>
-</tr>
-</table>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
-
----
-
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="30" /> GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
 <img src="./pr-stats.svg" alt="Pull request activity by organization" width="98%" />
 
-</div>
+<br/><br/>
 
-<br/>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmanSingh-24&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7B00FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AmanSingh-24&show_icons=true&include_all_commits=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=7B00FF&text_color=FFFFFF" />
 <img width="49%" src="https://streak-stats.demolab.com/?user=AmanSingh-24&theme=radical&hide_border=true&background=0D1117&ring=00F7FF&fire=7B00FF&currStreakLabel=00F7FF" />
 
 <br/><br/>
@@ -333,73 +199,38 @@ Designed and built the SQL data pipeline connecting the backend service layer to
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanSingh-24&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmanSingh-24&layout=compact&langs_count=8&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" />
 <img width="49%" src="https://github-contributor-stats.vercel.app/api?username=AmanSingh-24&limit=5&theme=radical&hide_border=true&bg_color=0D1117&title_color=00F7FF&text_color=FFFFFF" />
 
-</div>
+<br/><br/>
 
-<br/>
+<img src="https://github-profile-trophy.vercel.app/?username=AmanSingh-24&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1&column=7" />
 
-<!-- ===================== SNAKE ===================== -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
 </div>
 
 ---
 
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216121986-1a506a75-2381-41fb-b209-6177d3b37a87.png" width="30" /> Connect With Me
+## Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/AmanSingh-24">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
 <a href="https://www.linkedin.com/in/aman-kumar-singh-be/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://aman-singhdev.vercel.app/">
+<a href="https://aman-ks.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="mailto:amansinghrajput9005@gmail.com">
+<a href="mailto:amankumarsingh.dev@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/AmanSingh-24">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="400">
+<sub><i>Building • Learning • Iterating • Impacting</i></sub>
 
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</div>
-
----
-
-<br/>
-
-## <img src="https://user-images.githubusercontent.com/74038190/216122003-15d6f2d9-0a57-44c0-825e-5ff71e77f6a8.png" width="30" /> Dev Quote
-
-<div align="center">
-
-<h3><i>"Keep learning, Keep coding — success is just a push to GitHub away."</i></h3>
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=%E2%9A%A1+Building+%E2%80%A2+Learning+%E2%80%A2+Iterating+%E2%80%A2+Impacting+%E2%9A%A1;Thanks+for+visiting!+%F0%9F%91%8B" />
 </div>
 
 <br/>
